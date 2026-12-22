@@ -1,15 +1,15 @@
 {
-  "version": "0.2.62",
-  "notes": "# 0.2.62\n\n- 人物角色检查失败时显示命中姓名、具体规则和输出短片段。\n- 归纳与报告错误按触发段落的有效引用关联候选文书；无引用、无效引用明确标记无法定位，不把整组文书认定为错误来源。\n- 导出诊断包包含上述定位信息，关于页同步说明。\n- 初始提示词与缓存键保持不变，成功阅读和归纳进度继续复用，旧报告保留。\n\n验证：32项分析测试通过、1项忽略；Clippy、前端和Tauri生产构建通过。此版本增强定位能力，未做客户原批次云端验收，不宣称已有角色混淆或误报已解决。\n",
-  "pub_date": "2026-10-23T01:45:49Z",
+  "version": "0.2.63",
+  "notes": "- Windows 更新优先从阿里云上海下载同版本安装包。网络失败或文件尚未同步时尝试原有线路。可在「关于」重试下载、用浏览器下载或选择本地安装包。更新前仍须检查版本并通过签名验证。\n- 工作台与批次页面采用红黑配色。问题复核时可在同一屏查看文书队列、原文位置和处置记录，切换文书时保留本页草稿。\n- 重新生成报告时保留已导出的文件。改进报告续跑、暂停、手工修订和个人评议，减少重复读取大批次材料。\n- 改进长文分段、重复问题合并、文书重导和起诉意见书对照，补充统计口径和异常提示。\n- 升级前请保存工作并备份应用数据目录。新版兼容旧稿，旧版无法读取部分新增的修订历史。遇到问题请先保留数据和日志。\n\n如果旧版本能查到更新但下载失败，可关闭程序后用同版本 Windows 安装包覆盖安装一次，无需卸载。安装本版后，之后更新才会优先使用上海线路。\n",
+  "pub_date": "2026-12-22T02:46:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazZNeDhZeC91U3ZqYXkrT2I4VnFzNFYzbkJjeWdnb0lXSGhDc3V5Y29UaWtFVFQvK3dkcUhBaUJGV1RuVjVZOVQ1bmNaRmNXWm43dEZEUGp4ejJHM2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzE5ODg1CWZpbGU65paH5Lmm6LSo5qOAXzAuMi42Ml94NjQtc2V0dXAuZXhlCmtNekc1dFFvVmQ5T3dMUmRpUjRnZXVtNnFhRlRWeGl4MkpZT055K3hjazAybkhrLzhOVkxnbWIwMzQrb3NwcTVqNVEzMVNlT0pEaHRiWFR3MmxMM0JBPT0K",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.62/document-quality-inspector_0.2.62_x64-setup.exe.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazNCZStmU1Bya3VnQ3BLa0FiendIakRzMWJIVW9talZEQkdWSU1YMlVQVXVqU055T3cyb212VUZmSlhteUZHYTBPRms5SWtSandwZTNOTkJoRXZyU3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA3NDcwCWZpbGU65paH5Lmm6LSo5qOAXzAuMi42M194NjQtc2V0dXAuZXhlCkJ6eFNTa0tXRXBZd2tnZFZpRC9kY2xkQ3hyQzlJbTlkWTBiekwzdjEyeEpkTEwrc0owbUtKM0YwUnRDVDd2TGwzNDlwLzA0YTl0VFYrNm1YN1RQWEFBPT0K",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.63/document-quality-inspector_0.2.63_x64-setup.exe.bin"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNay9xZVBETTd6b0N3UG91bzNha0g2cHhZbkZ6RUVRazFiREw2L21Ia0hGelFDbDRBSkRSYTl1cGJ5azFrUitaQ3M2TUN5Lzhzdk1LUG5JSnlESFd1dWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzE5NzUzCWZpbGU65paH5Lmm6LSo5qOALmFwcC50YXIuZ3oKY1MreWRMbUxsS2p0UVZUUUFUdHUwUWtZZjIyWTRVWTVjMDhDRDNSdEVCYUg5NkdIYkoxSkJiY3duYzAwWTN4TlAzN2hnaTl2anVUc1prbHoyaFMxQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.62/document-quality-inspector_0.2.62_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazNpKzFkeTJGdElYUkhldnUvV043RWN1cWxYMlM3Z3RocVBKZ04zelE3RnE4YUx4eFI0ekJBaHFPRldmVzZKOUJhaUM0dENneHJucnFSWG5aNmJsbGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA3MDgyCWZpbGU65paH5Lmm6LSo5qOALmFwcC50YXIuZ3oKSUF6UW5IcnRKVnc3RTVYeU9uREIwSXpIVUI1clVYL2VZc0N5OVBpNURZUFY3SkRmZ29CdTdRRkxEbGhKU00ydXVrTFU1TkZaMGVNVWVmYTkwRVVmQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.63/document-quality-inspector_0.2.63_aarch64.app.tar.gz"
     }
   }
 }
