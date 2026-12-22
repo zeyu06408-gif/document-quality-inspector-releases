@@ -37,3 +37,5 @@ jobs:
         run: python3 -B scripts/test_sync_windows_oss.py
       - name: 校验 Windows 独立发布及更新清单
         run: python3 -B scripts/test_windows_release.py
+      - name: 校验上海清单升级、防回退和回读
+        run: python3 -B scripts/test_sync_manifest.py

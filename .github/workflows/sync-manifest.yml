@@ -1,0 +1,50 @@
+name: 同步最新正式版 Windows 清单至上海
+on:
+  workflow_dispatch:
+  workflow_call:
+    secrets:
+      ALIYUN_OIDC_PROVIDER_ARN:
+        required: true
+      ALIYUN_ROLE_ARN:
+        required: true
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: shanghai-windows-manifest
+  cancel-in-progress: false
+
+jobs:
+  manifest:
+    if: github.repository == 'zeyu06408-gif/document-quality-inspector-releases' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+          persist-credentials: false
+      - name: 读取最新正式版清单与签名
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir release-info
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" > release-info/release.json
+          tag="$(jq -er '.tag_name' release-info/release.json)"
+          [[ "$tag" =~ ^app-v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          gh release download "$tag" -R "$GITHUB_REPOSITORY" -D release-info -p latest.json -p '*_x64-setup.exe.sig'
+          python3 -m venv "$RUNNER_TEMP/oss"
+          "$RUNNER_TEMP/oss/bin/python" -m pip install --disable-pip-version-check 'alibabacloud-oss-v2==1.4.2'
+      - name: 申请临时上传权限
+        uses: aliyun/configure-aliyun-credentials-action@1e5248c8d5d93a8781ac344a68e19a43341e79e6
+        with:
+          oidc-provider-arn: ${{ secrets.ALIYUN_OIDC_PROVIDER_ARN }}
+          role-to-assume: ${{ secrets.ALIYUN_ROLE_ARN }}
+          role-session-name: dqi-manifest-${{ github.run_id }}
+          role-session-expiration: 900
+          audience: sts.aliyuncs.com
+      - name: 核对上海安装包、同步清单并匿名回读
+        run: '"$RUNNER_TEMP/oss/bin/python" -B scripts/sync_manifest.py release-info'

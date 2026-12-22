@@ -357,3 +357,13 @@ jobs:
             --title "文书质检 v${RELEASE_VERSION}" \
             --notes "$RELEASE_NOTES" \
             --latest
+
+  sync-manifest:
+    needs: publish
+    permissions:
+      contents: read
+      id-token: write
+    uses: ./.github/workflows/sync-manifest.yml
+    secrets:
+      ALIYUN_OIDC_PROVIDER_ARN: ${{ secrets.ALIYUN_OIDC_PROVIDER_ARN }}
+      ALIYUN_ROLE_ARN: ${{ secrets.ALIYUN_ROLE_ARN }}
