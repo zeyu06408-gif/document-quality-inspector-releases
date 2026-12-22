@@ -35,3 +35,5 @@ jobs:
         run: python3 scripts/test_verify_windows_payload.py
       - name: 校验上海镜像上传和匿名下载规则
         run: python3 -B scripts/test_sync_windows_oss.py
+      - name: 校验 Windows 独立发布及更新清单
+        run: python3 -B scripts/test_windows_release.py
