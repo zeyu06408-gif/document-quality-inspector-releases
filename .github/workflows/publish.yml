@@ -188,9 +188,64 @@ jobs:
           if-no-files-found: error
           retention-days: 3
 
+  mirror:
+    name: 验签并同步 Windows 安装包到上海
+    if: github.repository == 'zeyu06408-gif/document-quality-inspector-releases' && github.ref == 'refs/heads/main'
+    needs: [build, macos]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      RELEASE_VERSION: ${{ inputs.version }}
+    steps:
+      - name: 读取同步脚本
+        uses: actions/checkout@v4
+        with:
+          path: publisher
+          sparse-checkout: scripts
+          persist-credentials: false
+
+      - name: 获取本次 Windows 产物
+        uses: actions/download-artifact@v4
+        with:
+          name: release-windows
+          path: release-assets
+
+      - name: 核对更新签名和同步配置
+        env:
+          PROVIDER: ${{ secrets.ALIYUN_OIDC_PROVIDER_ARN }}
+          ROLE: ${{ secrets.ALIYUN_ROLE_ARN }}
+        run: |
+          set -euo pipefail
+          [[ -n "$PROVIDER" && -n "$ROLE" ]] || { echo "缺少上海同步角色配置"; exit 1; }
+          [[ "$RELEASE_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          file="release-assets/document-quality-inspector_${RELEASE_VERSION}_x64-setup.exe"
+          [[ -s "$file" && -s "$file.sig" && ! -L "$file" && ! -L "$file.sig" ]]
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends minisign
+          # Tauri encodes the complete Minisign signature file in base64.
+          tr -d '\r\n' < "$file.sig" | base64 --decode > "$RUNNER_TEMP/windows.minisig"
+          minisign -Vm "$file" -x "$RUNNER_TEMP/windows.minisig" -P 'RWR7TBwqGBwMkxiBF6iJ8l/U1G0WUnTQ37lacvXtR9RdKAAoEe8ruPWx'
+          python3 -m venv "$RUNNER_TEMP/oss"
+          "$RUNNER_TEMP/oss/bin/python" -m pip install --disable-pip-version-check 'alibabacloud-oss-v2==1.4.2'
+
+      - name: 申请 15 分钟上传权限
+        uses: aliyun/configure-aliyun-credentials-action@1e5248c8d5d93a8781ac344a68e19a43341e79e6 # v1.1.0
+        with:
+          oidc-provider-arn: ${{ secrets.ALIYUN_OIDC_PROVIDER_ARN }}
+          role-to-assume: ${{ secrets.ALIYUN_ROLE_ARN }}
+          role-session-name: dqi-${{ github.run_id }}
+          role-session-expiration: 900
+          audience: sts.aliyuncs.com
+
+      - name: 上传并匿名下载比对完整安装包
+        run: '"$RUNNER_TEMP/oss/bin/python" -B publisher/scripts/sync_windows_oss.py "$RELEASE_VERSION" release-assets'
+
   publish:
     name: 验证并发布
-    needs: [build, macos]
+    needs: [build, macos, mirror]
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
