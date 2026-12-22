@@ -1,11 +1,11 @@
 {
-  "version": "0.2.65",
-  "notes": "# 文书质检 0.2.65\n\n- 「季度对照」和「批次质量比照」新增六维雷达图。灰色虚线代表前期，红色实线代表本期，可直接查看提升和下降最大的维度。\n- 可按全体、院、区域或个人切换，分文种查看。院和区域纳入各期全部有效样本，人员更换后仍能比较。个人只比较两期都能确认身份的检察官。\n- 点击维度名称可核对两期受检人数、文书份数和发现问题的份数。未检查的维度留空，同一篇文书在同一维度发现多个问题只计一份。\n- 支持单独保存雷达图图片。批次比照的 Word 和 Excel 增加全样本雷达图，两种比照的 Excel 均增加六维明细。\n- 批次深度分析可以结合六维分差、每万字问题数和原句，分析质量变化的原因并提出建议。\n",
-  "pub_date": "2026-12-22T09:00:20Z",
+  "version": "0.2.66",
+  "notes": "# 文书质检 0.2.66\n\n- Windows 版检查更新和下载安装包均优先连接阿里云上海。上海清单无法读取时，自动改用 GitHub 备用线路。\n- 上海暂未显示新版本时，会短暂核对 GitHub 主清单，减少同步延迟造成的漏报。\n- 如果检查失败，可在日志中按线路查看原因。安装前继续验证原有更新签名。\n",
+  "pub_date": "2026-12-22T09:25:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNa3plUkNkam9sVU1QQ1VEZlh6VzRwNTFLQ0dTbTVvWTU3ajlvNkRhK0JYcXp3bXUrZ2M3dkN1c1FOSmtXZXdWUkVSZ25RTW1jWmhzNjFaQ2hFdFNtUlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI5OTI0CWZpbGU65paH5Lmm6LSo5qOAXzAuMi42NV94NjQtc2V0dXAuZXhlClMvU2c1dzJhT2V0OGZOM1RMd0pWa2RwM1dQVFgySHFqVFJuQy9VcWZNei9aVDd6NlJuQUNTSGFDeGNINCtaRXJ1d0pRWlk5UXc2VVZ0aTlzaFY5ZUFBPT0K",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.65/document-quality-inspector_0.2.65_x64-setup.exe.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazNoK29Ed1d1c1lhUkx1bHhGRmRoVWo5WUNiUXVTZjVvUTlnUFFLbEZ1TDFqZ1pXdWhuSzNrT3JEMTBtMGU2YzBDcVgwTXROQkUzamQrRzh1anhyT2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTMxNDIzCWZpbGU65paH5Lmm6LSo5qOAXzAuMi42Nl94NjQtc2V0dXAuZXhlCmM0S1h1OVdhS1FPMUZqZS85cXpNVzRYQXZ5TmF2VFdPbDNwR3o0Y21oK2E4UHhjcnlCUW5reGc3aFIzTDRUZkVoOW9lYTBYVGUreHJsYWFsSDZydUJBPT0K",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.66/document-quality-inspector_0.2.66_x64-setup.exe.bin"
     }
   }
 }
