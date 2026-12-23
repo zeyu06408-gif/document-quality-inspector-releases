@@ -1,11 +1,11 @@
 {
-  "version": "0.2.67",
-  "notes": "# 文书质检 0.2.67\n\n- 在文书清单中自动识别审查报告的普通新版、认罪认罚新版和旧版。点击标签可查看依据、人工改判或恢复自动识别。\n- 按全体、院、区域和个人查看新模板使用率、判定覆盖率及待核对名单。按报告份数统计，空白和未判定的报告不计入使用率。\n- 季度和指定批次对照新增模板推广情况，可同时比较新旧版每万字问题数。院和区域保留人员变动后的样本，个人按两期身份匹配。Word 和 Excel 导出同步更新。\n- 支持导入 .wps 文书。部分旧格式需要本机安装可用的桌面版 WPS 或 Word，无法读取时可另存为 DOCX 后导入。\n",
-  "pub_date": "2026-12-23T03:34:08Z",
+  "version": "0.2.68",
+  "notes": "1. 新模板使用率只看新批次中落款自 2026 年 11 月 16 日起的实案审查报告。普通新版和认罪认罚新版合计除以已判定份数。11 月 15 日及以前的报告单列排除。\n2. 落款或版式不明的报告进入待核对，不计入使用率分母。可搜索原文、跳至文末，分别核对日期和版式，保存后自动重算。\n3. 批次清单、三性分析、季度对照及 Word、Excel 导出统一使用上述口径。其他质量指标继续比较前后两期。\n",
+  "pub_date": "2026-12-23T07:00:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazFZcDlrQUE1UHpnUWdvYmlaNU43Y1VMWHhhMkt1T1l2L1dWemluM3hSeTA5L1dSMzA1S0d4TmlHMUkvZit5eE9xNWlwOVZ5VHRNZTVSaDdVL1ZIV2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk2NzMxCWZpbGU65paH5Lmm6LSo5qOAXzAuMi42N194NjQtc2V0dXAuZXhlCnh4dkQ3c1Z3dGxwTVNXT2pPZysrNjJaOEZjWk1ieTZTM1FMUmV1WThKd1JTTm1hNEtxZGRndXZSdjNHZnpkZFA1ODBiSWtLaHVTRU92eGVvVTU5aUNnPT0K",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.67/document-quality-inspector_0.2.67_x64-setup.exe.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazhITVo3MFdMcTIyZXBDcnRiQWZnejdVZk1xUkw0OUlqL1ZtK3VxZjM0QjAwaDhXSkhDRHcrOU1ScmdEdDFySzUxQVNQaVJ5Rjh5cmIrbEVHSE5Na3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA5MTI4CWZpbGU65paH5Lmm6LSo5qOAXzAuMi42OF94NjQtc2V0dXAuZXhlClR4ekw2RXBGSHZ6bWRLNWNGNUFURDBoOHBXNVdPbkdkaHBXT2oyc3Bib1crRkFkNVFLaFJkbDJaUkd3U3dUVmVGZzZLOTB6VW5tRlFRTy9OYnR5U0NBPT0K",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.68/document-quality-inspector_0.2.68_x64-setup.exe.bin"
     }
   }
 }
