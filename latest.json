@@ -1,11 +1,11 @@
 {
-  "version": "0.2.68",
-  "notes": "1. 新模板使用率只看新批次中落款自 2026 年 11 月 16 日起的实案审查报告。普通新版和认罪认罚新版合计除以已判定份数。11 月 15 日及以前的报告单列排除。\n2. 落款或版式不明的报告进入待核对，不计入使用率分母。可搜索原文、跳至文末，分别核对日期和版式，保存后自动重算。\n3. 批次清单、三性分析、季度对照及 Word、Excel 导出统一使用上述口径。其他质量指标继续比较前后两期。\n",
-  "pub_date": "2026-12-23T07:00:37Z",
+  "version": "0.2.69",
+  "notes": "# 文书质检 0.2.69\n\n- 季度对照和批次质量比照的雷达图直接显示各组文种、检查口径和两期文书数。普通审查报告、简易或速裁表格审查报告和起诉书分开查看。\n- 两期都没有受检记录的维度在表格中单列。其余至少三个维度有得分时，雷达图按有得分的维度绘制，缺项不计为零分。\n- 季度对照中，同一规范下每项两期各至少受检两份即可查看分差。检查配置不同、混用或记录不完整时标为参考分差，Word 和 Excel 同步说明原因，原有排名不变。\n- 补充识别“证据分组摘录与分析”“证据分析”“证据审查”等标题及带括号的证据章节标题。此前因此分析失败的审查报告可在更新后重新分析。\n",
+  "pub_date": "2026-12-24T03:39:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazhITVo3MFdMcTIyZXBDcnRiQWZnejdVZk1xUkw0OUlqL1ZtK3VxZjM0QjAwaDhXSkhDRHcrOU1ScmdEdDFySzUxQVNQaVJ5Rjh5cmIrbEVHSE5Na3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA5MTI4CWZpbGU65paH5Lmm6LSo5qOAXzAuMi42OF94NjQtc2V0dXAuZXhlClR4ekw2RXBGSHZ6bWRLNWNGNUFURDBoOHBXNVdPbkdkaHBXT2oyc3Bib1crRkFkNVFLaFJkbDJaUkd3U3dUVmVGZzZLOTB6VW5tRlFRTy9OYnR5U0NBPT0K",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.68/document-quality-inspector_0.2.68_x64-setup.exe.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazZmY0UzY1lnaHVyendMSUU0a29TclVGRFN0OWl6dkFxbjBoNFNXM0wxdmw4ZGJIWUZXYVZnbGg2ZTNOeVptQ0ZxRHk4NTdZZG93ZE0vTk51MHJxUndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgzMTIxCWZpbGU65paH5Lmm6LSo5qOAXzAuMi42OV94NjQtc2V0dXAuZXhlClE4SWliaFNMVVY5MTBJYWp2bFB3SHpKSDE4MW1hR0RNQldXU2svdmNrcWM0Y1ZZTzR4dGNFSHlYU1VNQWFESGdMVHh4My9CV1ptS3c4OUsvVTl2MkFnPT0K",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.69/document-quality-inspector_0.2.69_x64-setup.exe.bin"
     }
   }
 }
