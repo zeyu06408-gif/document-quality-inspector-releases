@@ -1,11 +1,11 @@
 {
-  "version": "0.2.71",
-  "notes": "文书质检 0.2.71（Windows x64）\n\n- 统一雷达图、统计排名、季度对照与导出报告的计算方式。起诉书按篇，审查报告按每万字计算。不同文种分别比较。\n- 季度对照新增书面分析，可按院、区域和两期均有记录的承办人查看变化。报告说明哪些文书未参与对照及具体原因。\n- 三性报告和独立自由分析可以填写关注问题。模型写作前会结合原句、同篇问题和同一人不同稿件的差异，比较不同解释并提出改稿建议。这一步通常会增加一次模型调用。已有报告保留。\n",
-  "pub_date": "2026-12-28T06:27:04Z",
+  "version": "0.2.72",
+  "notes": "1. 重做固定质检报告。多篇文书先看讲评重点和原句示例，完整修改意见可在 Excel 的“逐篇修改单”中筛选。\n2. 三性报告和独立自由分析支持写前回查原文，寻找不同写法和反例。季度报告结合问题占比、实际问题率和人员变化分析两期差异。\n3. 改进重复提示识别。旧批次可在固定质检报告中点击“检查历史重复提示”逐条复核。文件名和正文人名交叉、引文只在其他文书中出现时提示核对。\n4. 恢复雷达图六个维度，支持切换查看起诉书篇均问题和审查报告每万字问题，便于直接比较前后变化。\n",
+  "pub_date": "2026-12-28T14:49:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazY3K0xIa3RFWkJSTFAwVTZ4ZVBWVGtERkdySlNsYjdQYzhackdwYklET0gvb3d5ZDJWdFE2d2RBSDAxRVdPUUFyVmpSZ1RqUFBLZTZZQlJQejZoaVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5MDgyCWZpbGU65paH5Lmm6LSo5qOAXzAuMi43MV94NjQtc2V0dXAuZXhlCnQxN0FOK2ZsL2Nvbi9weDNyQnMwYW5qR0NBcFc0enZRQTlGV2Z5eWhFdjR1bjIxaE5JZ0Vkbkw0QzQ0amNZeE10R2hoR2JYdWhWcUlYM0JXakFNbEJ3PT0K",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.71/document-quality-inspector_0.2.71_x64-setup.exe.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNa3k0dW93eUNLb0Q1b0gyMkh2SWtYUUxndUN1Tm53T0g4bjlDWVZ3TlVCcUVKMlVzL0cyaWJUclBPbHZQaU5RamZEY0dnUHhCWjZPQ051UHVBQ3NpMmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY5MjM3CWZpbGU65paH5Lmm6LSo5qOAXzAuMi43Ml94NjQtc2V0dXAuZXhlCjRNN3RVVHpzQ2ZPK1E4eGFCN1REQTN4dldya2IwM0ttaTBsSXlJRmlkZk9ORjNyOGhvTGl0MVRvY3BudU53ZXBTM3NoYlRmN1oxbkZpVnRMVDZPaERnPT0K",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.72/document-quality-inspector_0.2.72_x64-setup.exe.bin"
     }
   }
 }
