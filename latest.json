@@ -1,11 +1,11 @@
 {
-  "version": "0.2.73",
-  "notes": "三性分析和独立自由分析支持对照同一案件的起诉书与审查报告，从具体写法、事实和证据中分析问题，提出修改建议。\n生成报告时复算统计数据，逐段核对原文依据。可以从报告回查相关文书，查看分析覆盖情况和各院新模板使用情况。\n已有批次可直接重新生成这两类报告，无需重新进行单篇质检。\n",
-  "pub_date": "2026-12-30T02:03:39Z",
+  "version": "0.2.74",
+  "notes": "修正大批次三性分析和独立自由分析反复提示归纳超限的问题。分层归纳保留依据编号，写作前调回对应原文。\n阶段稿按原因汇总提示，可展开查看原始记录。\n已有阶段稿可保持原批次、样本范围和模型，点击“生成报告（复用可用进度）”继续。无需重新做单篇质检。\n已在模拟批次验证生成和续接，原批次成稿效果与 Windows 实机升级待验证。\n",
+  "pub_date": "2026-12-30T08:29:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNa3hDRVkxdzF6WEloVjQ3Wmx3OHVsMTQ0eDNrOXpPUVBzMnltcXBXVksxUFJxSHZvekI0TTBjb0VDT0NXOHJpelUxeHNIc2xDaDM0cGtYdzlJSyt0R2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk1NzA2CWZpbGU65paH5Lmm6LSo5qOAXzAuMi43M194NjQtc2V0dXAuZXhlCmlKQUluQjhNbHgxUEJnVkV2aS9RNzhMRCtidytqbTRIbXFySGpvSmt5VEpwZTJzdHQ5Y3R2STd1UjhsTzBFSDFuSHFsZ0J2cFFZU21YNk1ocVA3NUNBPT0K",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.73/document-quality-inspector_0.2.73_x64-setup.exe.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNa3hnUERkQnVHQk5IazRlWC95QldyMEs5eGRsajhDZFh3TmZoZE5Iamk5dHFwMjljNThuMFlIZ3pGTDFyRDVRdUhtN28wK25nNTN4K1JROHRzdFVLQkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE5MjA2CWZpbGU65paH5Lmm6LSo5qOAXzAuMi43NF94NjQtc2V0dXAuZXhlCml0bmNDRUNTUkxMcUFKMCtRbXdCK3g0V3Aybiswb0pJOVJkeWp1dUN5OVVqbng2bUEwRDZtL0FOd3RjUzRTZHE4aUh1eUVkZUwwVkliNlZJcEFlTURBPT0K",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.74/document-quality-inspector_0.2.74_x64-setup.exe.bin"
     }
   }
 }
