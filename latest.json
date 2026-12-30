@@ -1,11 +1,11 @@
 {
-  "version": "0.2.74",
-  "notes": "修正大批次三性分析和独立自由分析反复提示归纳超限的问题。分层归纳保留依据编号，写作前调回对应原文。\n阶段稿按原因汇总提示，可展开查看原始记录。\n已有阶段稿可保持原批次、样本范围和模型，点击“生成报告（复用可用进度）”继续。无需重新做单篇质检。\n已在模拟批次验证生成和续接，原批次成稿效果与 Windows 实机升级待验证。\n",
-  "pub_date": "2026-12-30T08:29:08Z",
+  "version": "0.2.75",
+  "notes": "季度对照和批次比照新增六维文书合格率，可核对两期各项合格份数、受检份数、问题项数及百分点变化。\n新增整改目标视图，分文种测算问题率减半的目标和差距。前期缺少样本时可用本期制定下期计划。\n支持保存当前雷达图，并提示问题率与涉及文书占比变化方向不同的情况。实际问题数、原有评分和排名保持不变。\n",
+  "pub_date": "2026-12-30T14:41:56Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNa3hnUERkQnVHQk5IazRlWC95QldyMEs5eGRsajhDZFh3TmZoZE5Iamk5dHFwMjljNThuMFlIZ3pGTDFyRDVRdUhtN28wK25nNTN4K1JROHRzdFVLQkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE5MjA2CWZpbGU65paH5Lmm6LSo5qOAXzAuMi43NF94NjQtc2V0dXAuZXhlCml0bmNDRUNTUkxMcUFKMCtRbXdCK3g0V3Aybiswb0pJOVJkeWp1dUN5OVVqbng2bUEwRDZtL0FOd3RjUzRTZHE4aUh1eUVkZUwwVkliNlZJcEFlTURBPT0K",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.74/document-quality-inspector_0.2.74_x64-setup.exe.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazczTmp4L0pLL3IxbC9CSjYxaGFGZlZlcHc1U1RaYlFTRjg5bTNqaWdMQ0FyenFuVVo5MkQ5M2V1dHpZa1crNUw0TTUrc1BCdHZaN1Zxc05MbGNSeFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQxNTA5CWZpbGU65paH5Lmm6LSo5qOAXzAuMi43NV94NjQtc2V0dXAuZXhlCnVHMmVyVHVJb29EbmYwQTh4Rm9BQ0t3MWM5c0RxZUlhM25EejJOaVVUb3hnaU8zYUJkRFl2bHk4SlprRHJjanhnWW1jQkxDRzVwamhLMkd1UWdJY0F3PT0K",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.75/document-quality-inspector_0.2.75_x64-setup.exe.bin"
     }
   }
 }
