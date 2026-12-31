@@ -1,11 +1,11 @@
 {
-  "version": "0.2.76",
-  "notes": "季度对照与批次比照会在本机核对历史检查记录，恢复可确认的雷达图数据。更新后先重新预览，无需先整批重跑。\n如果只有问题明细，可查看“历史检出参考”。起诉书按篇、审查报告按每万字展示，两期共用刻度，参考数据不计入评分或排名。\n雷达图和 Excel 明细补充各期未计分的原因及份数。\n",
-  "pub_date": "2026-12-30T16:00:59Z",
+  "version": "0.2.77",
+  "notes": "季度对照的六维雷达图新增「本期问题减半测算」。点一下即可把前期原值与本期问题数减半后的模拟值放在同一张图上对照，再点一次恢复实绩。已有统计可直接使用，无需重新质检。\n\n起诉书仍按篇、审查报告仍按每万字计算。图例区分实绩和模拟值，图内不加标签，保存图片时在图下说明算法。测算不改变质检记录、正式得分、排名或报告。\n",
+  "pub_date": "2026-12-31T06:38:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazhTN05DUGdqeGhIRGsrdkhwYXRuZmhoTXlUVFp1WmRkV0Y4ZTBSSFh6OCtYWERnTkV6UHVzYWRDeVZJUStkWi94TFdaOWovb1I4YTlnekZwbUsreHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ2MzMzCWZpbGU65paH5Lmm6LSo5qOAXzAuMi43Nl94NjQtc2V0dXAuZXhlClFYeEprT0lwd1k3bFZFbzI1TFhlR2NtSksrc3NxRk5JaWJHbGVvYndIT2VnTTJqeVJscFFhVTZKS2IvUm1kYkE3R3hxZ2l5Zi9YckVJaG5obVpwU0J3PT0K",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.76/document-quality-inspector_0.2.76_x64-setup.exe.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazIyRnRTTWdWL3NCRkF2UHkxUXpNcE1jNG5VUk1Wd1Nsa2xaNXQrRGFhRVhGRFlGUUpwS3JvMVpodzF6aGp2bXNCOHl0cmdMWThWcjBOeXpRc1VxMWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4NzAyCWZpbGU65paH5Lmm6LSo5qOAXzAuMi43N194NjQtc2V0dXAuZXhlCnpXa3k1WjlOTHZ0eVlsaEhaN2VyQVUxenlXRlRoR25mUUpxNkhxZ1hYMHlPanNoTFBHTlBoaWlmZE9jQVUvQVFVUnhaTkYvYnJXY2swVWtPVDBYekNnPT0K",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.77/document-quality-inspector_0.2.77_x64-setup.exe.bin"
     }
   }
 }
