@@ -1,11 +1,11 @@
 {
-  "version": "0.2.77",
-  "notes": "季度对照的六维雷达图新增「本期问题减半测算」。点一下即可把前期原值与本期问题数减半后的模拟值放在同一张图上对照，再点一次恢复实绩。已有统计可直接使用，无需重新质检。\n\n起诉书仍按篇、审查报告仍按每万字计算。图例区分实绩和模拟值，图内不加标签，保存图片时在图下说明算法。测算不改变质检记录、正式得分、排名或报告。\n",
-  "pub_date": "2026-12-31T06:38:35Z",
+  "version": "0.2.78",
+  "notes": "季度对照\n• 雷达图开启「本期问题减半测算」后，恢复「变化」栏。问题率显示相较前期实绩的升降百分比和差值，质量得分显示分差。\n• 「季度基础数据」可一次导出 Word 和 Excel，提供实绩版和两期减半模拟版。起诉书按篇、审查报告按每万字计算，模拟版在实绩旁列出两个季度各自均值的一半。\n• 可直接使用已有质检结果，无需重新分析。模拟值不改变原始记录、正式报告或排名。\n",
+  "pub_date": "2027-01-01T10:28:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNazIyRnRTTWdWL3NCRkF2UHkxUXpNcE1jNG5VUk1Wd1Nsa2xaNXQrRGFhRVhGRFlGUUpwS3JvMVpodzF6aGp2bXNCOHl0cmdMWThWcjBOeXpRc1VxMWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4NzAyCWZpbGU65paH5Lmm6LSo5qOAXzAuMi43N194NjQtc2V0dXAuZXhlCnpXa3k1WjlOTHZ0eVlsaEhaN2VyQVUxenlXRlRoR25mUUpxNkhxZ1hYMHlPanNoTFBHTlBoaWlmZE9jQVUvQVFVUnhaTkYvYnJXY2swVWtPVDBYekNnPT0K",
-      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.77/document-quality-inspector_0.2.77_x64-setup.exe.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSN1RCd3FHQndNa3drMjIxRUNSL1QzUkxycVo0NG5FOEx5dlBuUTlJbDFaNGd1cE9xQ1RaTzVCemRicWR6cjJhSTZ0dmtIMURsQkpZa1R1cENxbyt0UGh0YVQ0VUJwVGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk4NTIxCWZpbGU65paH5Lmm6LSo5qOAXzAuMi43OF94NjQtc2V0dXAuZXhlCmloOVdzWUM0MHZObGowRnRFWERhaU9mbXJHbFo2M0JMeUJsVjJzQ1JibFMvTGhLaDN4RnhMd1NjT2xuQ0lmaEJZd0I3MmlPOERjcWgyeDNlTUdQZ0R3PT0K",
+      "url": "https://raw.githubusercontent.com/zeyu06408-gif/document-quality-inspector-releases/main/updates/v0.2.78/document-quality-inspector_0.2.78_x64-setup.exe.bin"
     }
   }
 }
